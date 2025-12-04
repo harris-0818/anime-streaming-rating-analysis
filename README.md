@@ -16,13 +16,14 @@ In addition, this project demonstrates **real-world data preparation**, includin
 ---
 
 ## 📁 Project Structure
+```
 anime-streaming-rating-analysis/
 │
 ├── README.md
 ├── anime_analysis.ipynb        # Main notebook with all analysis code
 ├── data/
 │   └── titles.csv              # Original Crunchyroll dataset
-
+```
 ---
 
 ## 🔍 What This Project Demonstrates
@@ -122,4 +123,5 @@ Although it began as a student project, it reflects skills needed in analytics a
 ## 📣 Notes
 
 This repository focuses on **code and data**, not UI or screenshots.  
+
 The value of the project is in the **cleaning, merging logic, and analysis workflow**.
